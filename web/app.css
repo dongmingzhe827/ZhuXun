@@ -1,0 +1,34 @@
+/* Layout uses Tabler 1.4's stock spacing, type, controls, cards and grid. */
+[hidden] { display: none !important; }
+body { font-family: var(--tblr-font-sans-serif), "Microsoft YaHei UI", "PingFang SC", sans-serif; }
+[data-icon] { display:inline-flex; flex:none; align-items:center; }
+[data-icon] .icon { background:currentColor; mask:var(--symbol) center/contain no-repeat; -webkit-mask:var(--symbol) center/contain no-repeat; }
+.navbar-brand { font-size:1.35rem; letter-spacing:.03em; }
+.brand-icon .icon { width:2rem; height:2rem; margin-right:.45rem; }
+.card-img-top { width:100%; aspect-ratio:16/9; object-fit:cover; }
+#gallery .card { height:100%; }
+#gallery .card-body { flex-grow:0; }
+#gallery .card:focus-within { outline:2px solid var(--tblr-primary); }
+#gallery .card-title { font-size:1.02rem; }
+#article .card-body p, #answer { line-height:1.8; overflow-wrap:anywhere; }
+#answer .response { white-space:pre-wrap; }
+#article .detail-photo { display:block; width:100%; height:auto; }
+#article .rec-thumb { width:4.75rem; height:3.35rem; object-fit:cover; }
+#place-dialog .form-hint, #photo-dialog .form-hint { line-height:1.55; }
+#result-column .empty { padding:3rem 0; }
+@media (max-width: 575.98px) {
+  .navbar .btn { padding-inline:.6rem; }
+  .navbar-brand { font-size:1.18rem; }
+  .navbar .brand-icon .icon { width:1.65rem; height:1.65rem; margin-right:.25rem; }
+  .navbar .btn .icon { margin-right:.3rem; }
+  #gallery .card-body { padding:.8rem; }
+  #browse .page-title { font-size:1.1rem; }
+  #browse .btn-group .btn { padding-inline:.6rem; }
+  #image-aside .card-img-top { width:7rem; height:5rem; margin:.75rem 0 .75rem .75rem; border-radius:var(--tblr-border-radius); }
+  #image-aside .card { flex-direction:row; align-items:center; }
+  input.form-control { font-size:16px; }
+}
+@media (max-width: 355px) {
+  #sample [data-icon] { display:none; }
+  .navbar .btn { padding-inline:.45rem; }
+}

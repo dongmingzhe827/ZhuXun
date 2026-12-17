@@ -1,0 +1,186 @@
+<!doctype html>
+<!--
+  Static adaptation of Tabler's gallery.astro, GalleryPhoto.astro and
+  search-results.astro, distributed under MIT. See vendor/TABLER-LICENSE and vendor/LICENSE and
+  https://github.com/tabler/tabler. The original Tabler assets remain local.
+-->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>筑寻 · 乡土建筑导览</title>
+  <link rel="icon" href="/vendor/outline/building-pavilion.svg">
+  <link rel="stylesheet" href="/vendor/tabler.min.css">
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/vendor/tabler.min.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="navbar navbar-expand-md d-print-none">
+    <div class="container-xl">
+      <a href="#" class="navbar-brand pe-0 me-2 text-reset" id="brand">
+        <span data-icon="building-pavilion" class="text-primary brand-icon"></span>筑寻
+      </a>
+      <span class="text-secondary me-auto d-none d-sm-inline border-start ps-3 ms-2">乡土建筑导览</span>
+      <div class="d-flex gap-2 ms-auto">
+        <button type="button" class="btn btn-ghost-secondary" id="sample">
+          <span data-icon="photo"></span>试用示例图
+        </button>
+        <button type="button" class="btn btn-primary" id="photo-open" data-bs-toggle="modal" data-bs-target="#photo-dialog">
+          <span data-icon="camera"></span>拍照识建筑
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <div id="browse">
+      <div class="page-header">
+        <div class="container-xl">
+          <div class="row g-3 align-items-center">
+            <form id="search" class="col-12 col-lg-6" role="search">
+              <div class="input-group input-group-flat">
+                <span class="input-group-text"><span data-icon="search"></span></span>
+                <input type="search" id="query" class="form-control" autocomplete="off" maxlength="100"
+                       placeholder="搜索建筑名称、地点或外观特征" aria-label="建筑搜索">
+                <button class="btn" type="submit" id="search-go">搜索</button>
+              </div>
+            </form>
+            <div class="col-12 col-lg-auto ms-lg-auto">
+              <div class="d-flex gap-2 flex-wrap align-items-center">
+                <button type="button" class="btn" id="location-open" data-bs-toggle="modal" data-bs-target="#place-dialog">
+                  <span data-icon="map-pin"></span><span id="where">位置筛选</span>
+                </button>
+                <button type="button" class="btn btn-icon" hidden id="place-clear" aria-label="移除位置" title="移除位置"><span data-icon="x"></span></button>
+                <label class="form-check form-switch mb-0 ms-2">
+                  <input class="form-check-input" type="checkbox" id="gps" checked>
+                  <span class="form-check-label">读取照片 GPS</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-body">
+        <div class="container-xl">
+          <div class="row g-2 align-items-center mb-3">
+            <div class="col">
+              <h1 class="page-title" id="title">建筑图集</h1>
+              <div class="text-secondary mt-1" id="count" aria-live="polite">正在读取建筑资料…</div>
+            </div>
+            <div class="col-auto">
+              <div class="btn-group" role="group" aria-label="显示范围">
+                <button type="button" id="photos" class="btn active" aria-pressed="true">
+                  <span data-icon="layout-grid"></span>有图
+                </button>
+                <button type="button" id="all" class="btn" aria-pressed="false">
+                  <span data-icon="list"></span>全部档案
+                </button>
+              </div>
+            </div>
+          </div>
+          <div id="feedback" role="status" aria-live="polite"></div>
+          <div id="notice" role="status"></div>
+          <!-- Tabler Search results: NavAside and row-cards. -->
+          <div class="row g-3" id="results">
+            <aside class="col-md-3" id="image-aside" hidden></aside>
+            <div class="col-12" id="result-column">
+              <div class="row row-cards" id="gallery"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="detail" hidden>
+      <div class="page-header">
+        <div class="container-xl d-flex align-items-center flex-wrap gap-2">
+          <a href="#" class="btn me-auto" id="back"><span data-icon="arrow-left"></span>返回检索</a>
+          <span class="text-secondary" id="trail"></span>
+        </div>
+      </div>
+      <div class="page-body"><div class="container-xl" id="article" aria-live="polite"></div></div>
+    </div>
+
+    <footer class="footer footer-transparent py-3">
+      <div class="container-xl d-flex flex-wrap gap-3 align-items-center">
+        <span class="text-secondary me-auto">照片在本机处理。距离按两点直线计算。</span>
+        <a href="/credits.html" target="_blank" rel="noopener noreferrer" class="link-secondary">照片署名</a>
+        <a href="https://github.com/tabler/tabler" target="_blank" rel="noopener noreferrer" class="link-secondary">Tabler 开源模板</a>
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" class="link-secondary">© OpenStreetMap contributors</a>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<div class="modal fade" id="place-dialog" tabindex="-1" aria-labelledby="place-title" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <form class="modal-content" id="place-form">
+      <div class="modal-header">
+        <h2 class="modal-title" id="place-title">按位置查找建筑</h2>
+        <button type="button" class="btn-close" aria-label="关闭" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-2 mb-3">
+          <div class="col-sm-6"><button type="button" id="my-location" class="btn w-100">
+            <span data-icon="current-location"></span>使用当前位置
+          </button></div>
+          <div class="col-sm-6"><button type="button" id="demo-location" class="btn w-100">
+            <span data-icon="map-pin"></span>示例 · 长汀惠吉门
+          </button></div>
+        </div>
+        <p id="place-status" class="text-secondary" role="status"></p>
+        <div class="row g-2 mb-3">
+          <div class="col-6"><label for="latitude" class="form-label">纬度</label>
+            <input id="latitude" class="form-control" type="number" step="any" min="-90" max="90" placeholder="-90 至 90">
+          </div>
+          <div class="col-6"><label for="longitude" class="form-label">经度</label>
+            <input id="longitude" class="form-control" type="number" step="any" min="-180" max="180" placeholder="-180 至 180">
+          </div>
+        </div>
+        <label for="radius" class="form-label">搜索半径</label>
+        <select id="radius" class="form-select">
+          <option value="0.05">50 米</option><option value="0.5">500 米</option>
+          <option value="1">1 公里</option><option value="2" selected>2 公里</option>
+          <option value="5">5 公里</option><option value="10">10 公里</option>
+          <option value="20">20 公里</option>
+        </select>
+        <div class="form-hint">使用 WGS84 坐标。手填位置优先，留空时可使用照片中的 GPS 信息。</div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn me-auto" id="place-reset">移除位置</button>
+        <button type="submit" class="btn btn-primary" id="place-apply">应用筛选</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="photo-dialog" tabindex="-1" aria-labelledby="photo-title" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="photo-title" class="modal-title">拍照识建筑</h2>
+        <button type="button" class="btn-close" aria-label="关闭" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>尽量拍全正面，保留屋顶、门洞或牌匾。也可以选择已有照片。</p>
+        <video id="live" autoplay muted playsinline class="w-100 rounded mb-3" hidden></video>
+        <div id="camera-status" role="status" class="text-secondary mb-2"></div>
+        <input id="image-file" type="file" accept="image/jpeg,image/png,image/bmp,.jpg,.jpeg,.png,.bmp" hidden>
+        <input id="mobile-camera" type="file" accept="image/*" capture="environment" hidden>
+        <div class="row g-2">
+          <div class="col-6"><button class="btn w-100" id="pick" type="button"><span data-icon="upload"></span>选择照片</button></div>
+          <div class="col-6"><button class="btn btn-primary w-100" id="shoot" type="button"><span data-icon="camera"></span><span id="camera-text">开启相机</span></button></div>
+        </div>
+        <div class="form-hint mt-2">支持 JPEG、PNG 和 BMP，单张不超过 32 MiB。</div>
+        <label class="form-check form-switch mt-3 mb-0">
+          <input class="form-check-input" type="checkbox" id="photo-gps" checked>
+          <span class="form-check-label">读取照片 GPS，按拍摄位置筛选</span>
+        </label>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

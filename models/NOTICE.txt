@@ -5,6 +5,7 @@ Project https://github.com/facebookresearch/dinov2
 Oquab, Darcet et al., DINOv2: Learning Robust Visual Features without Supervision.
 Original checkpoint https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth
 SHA256 b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9
+The Git repository stores 11 byte chunks, reassembled by prepare-model.cmake.
 Modified distribution vits14.f32 for this demo, SHA256
 28dc95f107b322c7465b93e86c5c3d18cf2429865d5784bd41cc4e80754a1bab
 Changes: packed FP32 projection weights in 16-wide blocks, rearranged patch channels,

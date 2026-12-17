@@ -1,0 +1,500 @@
+[
+  {
+    "id": 1,
+    "name": "五华楼",
+    "type": "城楼",
+    "city": "大理",
+    "lat": 25.69391,
+    "lon": 100.1611,
+    "geoSource": "https://mapcarta.com/W696847065",
+    "precision": "建筑参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "五华楼的历史可追溯到南诏时期，今天在大理古城看到的楼是1998年重建的。",
+        "source": "云南网《云南建筑大观：遥望古楼陈韵悠长》",
+        "url": "https://yn.yunnan.cn/system/2019/10/28/030505387.shtml"
+      },
+      {
+        "topic": "风格",
+        "text": "现楼把台座和楼阁叠在一起，底部一层为台座，上部有三层楼。观察时可以从台座向上数楼层。",
+        "source": "云南网《云南建筑大观：遥望古楼陈韵悠长》",
+        "url": "https://yn.yunnan.cn/system/2019/10/28/030505387.shtml"
+      },
+      {
+        "topic": "文化",
+        "text": "五华楼旧时有以钟鼓迎接贵宾的传统，钟声和鼓声承担了礼仪功能。",
+        "source": "云南网《云南建筑大观：遥望古楼陈韵悠长》",
+        "url": "https://yn.yunnan.cn/system/2019/10/28/030505387.shtml"
+      },
+      {
+        "topic": "位置",
+        "text": "五华楼坐落在大理古城中心。从南往北看，文献楼、南城门楼、五华楼和北城门楼排在同一条轴线上。",
+        "source": "云南网《云南建筑大观：遥望古楼陈韵悠长》",
+        "url": "https://yn.yunnan.cn/system/2019/10/28/030505387.shtml"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "世纪钟",
+    "type": "现代雕塑",
+    "city": "天津",
+    "lat": 39.13261,
+    "lon": 117.19918,
+    "geoSource": "https://mapcarta.com/es/N1123348424",
+    "precision": "地标参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "2000年1月1日零时，世纪钟在天津站前敲响。这个日期记录的是鸣钟时刻，不能据此认定竣工日期。",
+        "source": "北方网《天津年味浓》世纪钟条目",
+        "url": "https://news.enorth.com.cn/system/2021/02/01/050971651.shtml"
+      },
+      {
+        "topic": "风格",
+        "text": "这是以计时装置为主体的现代城市雕塑。钟盘中央和指针采用镂空设计，内外两圈之间嵌着十二星座青铜浮雕。",
+        "source": "北方网《天津年味浓》世纪钟条目",
+        "url": "https://news.enorth.com.cn/system/2021/02/01/050971651.shtml"
+      },
+      {
+        "topic": "文化",
+        "text": "天津建造这座钟来迎接新世纪。夜幕降临后，摆杆两端的太阳与月亮会亮起，呼应昼夜交替。",
+        "source": "北方网《天津年味浓》世纪钟条目",
+        "url": "https://news.enorth.com.cn/system/2021/02/01/050971651.shtml"
+      },
+      {
+        "topic": "位置",
+        "text": "世纪钟在天津站前广场，靠近解放桥河北区一端。",
+        "source": "北方网《天津年味浓》世纪钟条目",
+        "url": "https://news.enorth.com.cn/system/2021/02/01/050971651.shtml"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "惠吉门",
+    "type": "城楼",
+    "city": "长汀",
+    "lat": 25.8319906,
+    "lon": 116.3531748,
+    "geoSource": "https://www.openstreetmap.org/way/1545443722",
+    "precision": "城门轮廓参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "《长汀县志》卷六记有明末扩建惠吉门、修葺谯楼的工程。该记载不足以确定城门的始建年份。",
+        "source": "《长汀县志》卷六（识典古籍）",
+        "url": "https://www.shidianguji.com/book/NLG312001077014/chapter/1ljmznfvz09pe"
+      },
+      {
+        "topic": "年代",
+        "text": "惠吉门的旧城楼曾毁。2011年7月的报道记载，城门上方的两层城楼于当年4月重建。",
+        "source": "中国新闻网《“客家首府”重塑名城历史风貌》",
+        "url": "https://www.chinanews.com/cul/2011/07-13/3177344.shtml"
+      },
+      {
+        "topic": "风格",
+        "text": "惠吉门呈下部门洞、上部城楼的形制。重建的两层城楼采用砖木结构，檐角上翘。",
+        "source": "中国新闻网《“客家首府”重塑名城历史风貌》",
+        "url": "https://www.chinanews.com/cul/2011/07-13/3177344.shtml"
+      },
+      {
+        "topic": "位置",
+        "text": "惠吉门在福建长汀店头街尽头，附近是汀江沿岸的古城墙。",
+        "source": "中国新闻网《“客家首府”重塑名城历史风貌》",
+        "url": "https://www.chinanews.com/cul/2011/07-13/3177344.shtml"
+      },
+      {
+        "topic": "文化",
+        "text": "惠吉门所接的店头街曾聚集木工、打铁、纸伞等传统手工业。沿街走到城门，可以看到老城商贸空间与城防设施的衔接。",
+        "source": "中国新闻网《“客家首府”重塑名城历史风貌》",
+        "url": "https://www.chinanews.com/cul/2011/07-13/3177344.shtml"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "三元阁",
+    "type": "城楼",
+    "city": "长汀",
+    "lat": 25.8359136,
+    "lon": 116.3495676,
+    "geoSource": "https://www.openstreetmap.org/way/1545443704",
+    "precision": "城楼轮廓参考点",
+    "facts": [
+      {
+        "topic": "别名",
+        "text": "福建省政府在保护规划批复中将街区北界标作“广储门（三元阁）”，这两个名称在该文件中指向同一处。",
+        "source": "福建省政府《长汀县（南大街）历史文化街区保护规划》批复（闽政文〔2025〕247号）",
+        "url": "https://www.fj.gov.cn/zwgk/zfxxgk/szfwj/fzsj/202510/t20251028_7026842.htm"
+      },
+      {
+        "topic": "年代",
+        "text": "三元阁门上的城楼始建于明弘治年间，后来历经修缮。城楼年代与下方城门的历史应分开看。",
+        "source": "《人民日报海外版》2020年12月17日第11版",
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2020-12/17/11/rmrbhwb2020121711.pdf#page=1"
+      },
+      {
+        "topic": "风格",
+        "text": "三元阁城楼为两层楼阁，屋顶采用重檐歇山式。观察檐口时可以辨认上下两重屋檐。",
+        "source": "《人民日报海外版》2020年12月17日第11版",
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2020-12/17/11/rmrbhwb2020121711.pdf#page=1"
+      },
+      {
+        "topic": "文化",
+        "text": "三元阁过去供奉手执朱笔的魁星像，朝向汀州试院，寄托着当地人对文教兴盛、科举及第的期望。",
+        "source": "《人民日报海外版》2020年12月17日第11版",
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2020-12/17/11/rmrbhwb2020121711.pdf#page=1"
+      },
+      {
+        "topic": "位置",
+        "text": "三元阁位于福建长汀南大街历史文化街区的北界。",
+        "source": "福建省政府《长汀县（南大街）历史文化街区保护规划》批复（闽政文〔2025〕247号）",
+        "url": "https://www.fj.gov.cn/zwgk/zfxxgk/szfwj/fzsj/202510/t20251028_7026842.htm"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "广储门",
+    "type": "城楼",
+    "city": "长汀",
+    "lat": 25.8359136,
+    "lon": 116.3495676,
+    "geoSource": "https://www.openstreetmap.org/way/1545443704",
+    "precision": "按异名关联，封面地点待核",
+    "facts": [
+      {
+        "topic": "别名",
+        "text": "保护规划把广储门和三元阁并列为同一处地名。此处按名称关联文献，夜景照片的实际拍摄地点仍待核。",
+        "source": "福建省政府《长汀县（南大街）历史文化街区保护规划》批复（闽政文〔2025〕247号）",
+        "url": "https://www.fj.gov.cn/zwgk/zfxxgk/szfwj/fzsj/202510/t20251028_7026842.htm"
+      },
+      {
+        "topic": "位置",
+        "text": "文献中的广储门即三元阁，位于长汀南大街历史文化街区北界。本条夜景照片尚未核实拍摄地。",
+        "source": "福建省政府《长汀县（南大街）历史文化街区保护规划》批复（闽政文〔2025〕247号）",
+        "url": "https://www.fj.gov.cn/zwgk/zfxxgk/szfwj/fzsj/202510/t20251028_7026842.htm"
+      },
+      {
+        "topic": "年代",
+        "text": "按广储门的别名三元阁查证，门上城楼始建于明弘治年间，后世多次修缮。照片中的建筑身份仍待核实。",
+        "source": "《人民日报海外版》2020年12月17日第11版",
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2020-12/17/11/rmrbhwb2020121711.pdf#page=1"
+      },
+      {
+        "topic": "风格",
+        "text": "文献描述的三元阁城楼有两层，采用重檐歇山顶。当前夜景照片尚不足以确认建筑身份。",
+        "source": "《人民日报海外版》2020年12月17日第11版",
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2020-12/17/11/rmrbhwb2020121711.pdf#page=1"
+      },
+      {
+        "topic": "文化",
+        "text": "文献中的三元阁曾设魁星像，与对面的汀州试院相呼应，表达兴学重教的愿望。",
+        "source": "《人民日报海外版》2020年12月17日第11版",
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2020-12/17/11/rmrbhwb2020121711.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "汀州城楼",
+    "type": "城楼",
+    "city": "长汀",
+    "lat": null,
+    "lon": null,
+    "geoSource": "",
+    "precision": "照片对应的城门待核",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "档案未确定这座城楼的始建年代。汀州古城墙始筑于唐大历四年（769年），该年份仅可用于城墙整体。",
+        "source": "卢品文《浅析三元阁城墙城楼历史及保护修缮措施》",
+        "url": "https://m.fx361.com/news/2021/0806/8678168.html"
+      },
+      {
+        "topic": "文化",
+        "text": "长汀居民组织了古城墙修复协会，募集资金参与保护工作，推动多段城墙和城门的修复。",
+        "source": "福建省政府网《长汀：古韵悠远活色生香》",
+        "url": "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202307/t20230722_6211821.htm"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "汀州府文庙",
+    "type": "文庙",
+    "city": "长汀",
+    "lat": 25.836608,
+    "lon": 116.3522851,
+    "geoSource": "https://www.openstreetmap.org/node/14046257491",
+    "precision": "文庙参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "省级文物保护单位名录记载，汀州文庙建于南宋绍兴三年（1133年），明、清及民国时期都曾修葺。",
+        "source": "福建省政府第四批省级文物保护单位名录·汀州文庙",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E7%A6%8F%E5%BB%BA%E7%9C%81%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E7%AC%AC%E5%9B%9B%E6%89%B9%E7%9C%81%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%8F%8A%E5%85%B6%E4%BF%9D%E6%8A%A4%E8%8C%83%E5%9B%B4%E7%9A%84%E9%80%9A%E7%9F%A5.pdf#page=4"
+      },
+      {
+        "topic": "风格",
+        "text": "汀州府文庙大成殿保留明代主要木构架，面阔和进深各三间，使用抬梁式结构。",
+        "source": "福建省政府第四批省级文物保护单位名录·汀州文庙",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E7%A6%8F%E5%BB%BA%E7%9C%81%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E7%AC%AC%E5%9B%9B%E6%89%B9%E7%9C%81%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%8F%8A%E5%85%B6%E4%BF%9D%E6%8A%A4%E8%8C%83%E5%9B%B4%E7%9A%84%E9%80%9A%E7%9F%A5.pdf#page=4"
+      },
+      {
+        "topic": "文化",
+        "text": "明清时期它是汀州府的文庙。同城另有长汀县文庙，两处分别对应府、县不同层级。",
+        "source": "中文维基百科《汀州府文庙》",
+        "url": "https://zh.wikipedia.org/wiki/汀州府文庙"
+      },
+      {
+        "topic": "位置",
+        "text": "汀州府文庙在长汀县汀州镇兆征路20号。沿中轴线可辨认棂星门、泮池、大成门及大成殿。",
+        "source": "福建省政府第四批省级文物保护单位名录·汀州文庙",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E7%A6%8F%E5%BB%BA%E7%9C%81%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E7%AC%AC%E5%9B%9B%E6%89%B9%E7%9C%81%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%8F%8A%E5%85%B6%E4%BF%9D%E6%8A%A4%E8%8C%83%E5%9B%B4%E7%9A%84%E9%80%9A%E7%9F%A5.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "长汀县文庙",
+    "type": "文庙",
+    "city": "长汀",
+    "lat": 25.8371168,
+    "lon": 116.3536615,
+    "geoSource": "https://www.openstreetmap.org/node/13972082991",
+    "precision": "原县学大成殿参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "厦门大学校史报道将长汀县学大成殿的始建时间追溯至南宋。",
+        "source": "厦门大学新闻网转《福建侨报》校史报道",
+        "url": "https://news.xmu.edu.cn/info/1025/43209.htm"
+      },
+      {
+        "topic": "风格",
+        "text": "长汀县文庙大成殿采用抬梁式木构架，重檐歇山顶下设有前廊。明间有方形藻井。",
+        "source": "中文维基百科《长汀县文庙》",
+        "url": "https://zh.wikipedia.org/wiki/长汀县文庙"
+      },
+      {
+        "topic": "文化",
+        "text": "抗战期间厦门大学内迁长汀，县文庙成为学校办学场所，今天也可以从大学校史的角度理解它。",
+        "source": "厦门大学新闻网转《福建侨报》校史报道",
+        "url": "https://news.xmu.edu.cn/info/1025/43209.htm"
+      },
+      {
+        "topic": "位置",
+        "text": "长汀县文庙位于汀州镇东后巷，旧址也称汀州厦门大学旧址。",
+        "source": "中文维基百科《长汀县文庙》",
+        "url": "https://zh.wikipedia.org/wiki/长汀县文庙"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "济川门",
+    "type": "城楼",
+    "city": "长汀",
+    "lat": 25.8359162,
+    "lon": 116.3551401,
+    "geoSource": "https://www.openstreetmap.org/way/1545443718",
+    "precision": "城门轮廓参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "据汀州城墙条目的重建记录，济川门于2014年11月重建。这个时间不能作为古城门初建年份。",
+        "source": "中文维基百科《汀州城墙》",
+        "url": "https://zh.wikipedia.org/wiki/汀州城墙"
+      },
+      {
+        "topic": "位置",
+        "text": "济川门是古汀州府城门，从长汀水东街一带可以到达。",
+        "source": "《人民日报海外版》长汀古朴灵秀美",
+        "url": "https://paper.people.com.cn/hwbwap/html/2020-12/17/content_2024035.htm"
+      },
+      {
+        "topic": "文化",
+        "text": "济川门的夜景是当地古城游览的一部分，可以和店头街一起了解长汀保护老城、延续街巷风貌的做法。",
+        "source": "人民政协网《擦亮闽西明珠》",
+        "url": "https://www.rmzxw.com.cn/c/2021-07-29/2917448.shtml?n2m=1"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "解放桥",
+    "type": "桥梁",
+    "city": "天津",
+    "lat": 39.1317289,
+    "lon": 117.1999437,
+    "geoSource": "https://zh.wikipedia.org/wiki/解放桥_(天津)",
+    "precision": "桥梁参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "解放桥于1927年10月18日建成通车，当时名为万国桥。",
+        "source": "中文维基百科《解放桥（天津）》",
+        "url": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+      },
+      {
+        "topic": "风格",
+        "text": "桥身分为三孔，采用双叶立转开启形式，中跨两侧桥面可以向上转动以便船舶通过。",
+        "source": "中文维基百科《解放桥（天津）》",
+        "url": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+      },
+      {
+        "topic": "文化",
+        "text": "这座跨越海河的桥曾叫万国桥，见证了天津近代租界时期的城市交通发展。",
+        "source": "中文维基百科《解放桥（天津）》",
+        "url": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+      },
+      {
+        "topic": "位置",
+        "text": "解放桥横跨天津海河，连接河北区与和平区，河北区一侧邻近世纪钟。",
+        "source": "中文维基百科《解放桥（天津）》",
+        "url": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "天津劝业场",
+    "type": "商场",
+    "city": "天津",
+    "lat": 39.126,
+    "lon": 117.19467,
+    "geoSource": "https://zh.wikipedia.org/wiki/天津劝业场",
+    "precision": "建筑参考点",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "天津劝业场于1928年建成并开业。",
+        "source": "天津政务网《它是商场，更是天津人的记忆符号》",
+        "url": "https://www.tj.gov.cn/sy/tjxw/202410/t20241017_6754766.html"
+      },
+      {
+        "topic": "风格",
+        "text": "这处商业建筑把西式橱窗和中部天井引入商场，后来又在街角部位加建楼层用于娱乐。",
+        "source": "中文维基百科《天津劝业场》",
+        "url": "https://zh.wikipedia.org/wiki/天津劝业场"
+      },
+      {
+        "topic": "文化",
+        "text": "劝业场把购物、餐饮和娱乐集中在一栋楼内，在天津近代商业史上留下了“八大天”的记忆。",
+        "source": "天津政务网《它是商场，更是天津人的记忆符号》",
+        "url": "https://www.tj.gov.cn/sy/tjxw/202410/t20241017_6754766.html"
+      },
+      {
+        "topic": "位置",
+        "text": "劝业场位于天津市和平区滨江道和和平路交会处。",
+        "source": "中文维基百科《天津劝业场》",
+        "url": "https://zh.wikipedia.org/wiki/天津劝业场"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "崇圣寺三塔",
+    "type": "佛塔",
+    "city": "大理",
+    "lat": 25.7084889,
+    "lon": 100.1459389,
+    "geoSource": "https://zh.wikipedia.org/wiki/崇圣寺三塔",
+    "precision": "塔群参考点",
+    "facts": [
+      {
+        "topic": "位置",
+        "text": "三塔在大理古城西北方向，依次可辨认中间的千寻塔和南北两座小塔。",
+        "source": "中文维基百科《崇圣寺三塔》",
+        "url": "https://zh.wikipedia.org/wiki/崇圣寺三塔"
+      },
+      {
+        "topic": "年代",
+        "text": "关于三塔各自的精确始建年份，史料有不同说法。明清时期曾经修缮，1978年至1981年又进行大修。",
+        "source": "中文维基百科《崇圣寺三塔》",
+        "url": "https://zh.wikipedia.org/wiki/崇圣寺三塔"
+      },
+      {
+        "topic": "风格",
+        "text": "主塔千寻塔是方形空心砖塔，十六级密檐，呈唐代风格。两座小塔则采用八角楼阁式，均为十级。",
+        "source": "文化和旅游部《崇圣寺三塔文化旅游区》",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077"
+      },
+      {
+        "topic": "文化",
+        "text": "崇圣寺三塔集中呈现大理佛教文化。可从塔身平面和屋檐的差别来对照三座塔的建筑特征。",
+        "source": "文化和旅游部《崇圣寺三塔文化旅游区》",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "云南提督府旧址",
+    "type": "官署",
+    "city": "大理",
+    "lat": 25.6925111,
+    "lon": 100.1611194,
+    "geoSource": "https://zh.wikipedia.org/wiki/大理市各级文物保护单位列表",
+    "precision": "建筑参考点",
+    "facts": [
+      {
+        "topic": "位置",
+        "text": "云南提督府旧址在大理古城复兴路111号。",
+        "source": "中文维基百科《大理市各级文物保护单位列表》",
+        "url": "https://zh.wikipedia.org/wiki/大理市各级文物保护单位列表"
+      },
+      {
+        "topic": "年代",
+        "text": "第八批全国重点文物保护单位名录将这处古建筑的年代列为清代。",
+        "source": "国务院第八批全国重点文物保护单位名录",
+        "url": "https://www.gov.cn/gbgl/75e17ff291dd418f8f758d508087cd8b/files/6250670fc770465787b85d705d4b12f9.pdf#page=23"
+      },
+      {
+        "topic": "文化",
+        "text": "该旧址由国务院公布为全国重点文物保护单位，名录编号为8-0446-3-249。",
+        "source": "国务院第八批全国重点文物保护单位名录",
+        "url": "https://www.gov.cn/gbgl/75e17ff291dd418f8f758d508087cd8b/files/6250670fc770465787b85d705d4b12f9.pdf#page=23"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "汀州古城墙",
+    "type": "城墙",
+    "city": "长汀",
+    "lat": 25.83556,
+    "lon": 116.34944,
+    "geoSource": "https://zh.wikipedia.org/wiki/汀州城墙",
+    "precision": "城墙整体参考点，非入口",
+    "facts": [
+      {
+        "topic": "年代",
+        "text": "汀州古城墙始筑于唐大历四年（769年）。今天看到的墙段和门楼历经不同时期的扩建与修复。",
+        "source": "卢品文《浅析三元阁城墙城楼历史及保护修缮措施》",
+        "url": "https://m.fx361.com/news/2021/0806/8678168.html"
+      },
+      {
+        "topic": "风格",
+        "text": "城墙最初以土石筑成，至明洪武四年（1371年）加包砖石，建设过程体现了材料和工艺的变化。",
+        "source": "卢品文《浅析三元阁城墙城楼历史及保护修缮措施》",
+        "url": "https://m.fx361.com/news/2021/0806/8678168.html"
+      },
+      {
+        "topic": "文化",
+        "text": "长汀当地居民发起古城墙保护行动。2002年成立的民间协会组织募资，推动城墙、城门和城楼修复。",
+        "source": "福建省政府网《长汀：古韵悠远活色生香》",
+        "url": "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202307/t20230722_6211821.htm"
+      },
+      {
+        "topic": "位置",
+        "text": "汀州城墙位于福建省龙岩市长汀县汀州镇，临近汀江。城墙沿线覆盖多个城门。",
+        "source": "中文维基百科《汀州城墙》",
+        "url": "https://zh.wikipedia.org/wiki/汀州城墙"
+      }
+    ]
+  }
+]
