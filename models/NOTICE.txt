@@ -1,0 +1,16 @@
+DINOv2 ViT-S/14 (pretrained, original model without registers)
+Copyright (c) Meta Platforms, Inc. and affiliates.
+Licensed under the Apache License, Version 2.0. See Apache-2.0.txt.
+Project https://github.com/facebookresearch/dinov2
+Oquab, Darcet et al., DINOv2: Learning Robust Visual Features without Supervision.
+Original checkpoint https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth
+SHA256 b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9
+Modified distribution vits14.f32 for this demo, SHA256
+28dc95f107b322c7465b93e86c5c3d18cf2429865d5784bd41cc4e80754a1bab
+Changes: packed FP32 projection weights in 16-wide blocks, rearranged patch channels,
+interpolated the position grid to 16x16 (224-pixel input) and combined the class
+token with its position. Training parameters were not fine-tuned. The included
+tools/export_model.py regenerates the packed file and the PyTorch test vector.
+To regenerate, install PyTorch and NumPy and run from the project root:
+python3 tools/export_model.py /path/to/dinov2_vits14_pretrain.pth
+The photos in data/photos/ are separately licensed. See data/photos/ATTRIBUTION.md.
